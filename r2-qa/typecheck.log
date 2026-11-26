@@ -1,0 +1,49 @@
+
+> mk-esquadrias@0.1.0 check
+> astro check --noInteractive
+
+16:12:50 [content] Syncing content
+16:12:50 [content] Synced content
+16:12:50 [types] Generated 230ms
+16:12:50 [check] Getting diagnostics for Astro files in /srv/ned/projects/mk-esquadrias-v10...
+[96msrc/components/GlassCompare.astro[0m:[93m82[0m:[93m27[0m - [91merror[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m82[0m       {steps.map(([t, d], i) => <li><h3 class="h3">{t}</h3><p>{d}</p></li>)}
+[7m  [0m [91m                          ~[0m
+
+[96msrc/components/v9/Hero.astro[0m:[93m4[0m:[93m1[0m - [91merror[0m[90m ts(6133): [0m'whatsappLink' is declared but its value is never read.
+
+[7m4[0m import { whatsappLink } from '../../data/site';
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/v9/MeasureSketch.astro[0m:[93m201[0m:[93m78[0m - [91merror[0m[90m ts(2345): [0mArgument of type 'EventTarget' is not assignable to parameter of type 'HTMLInputElement'.
+  Type 'EventTarget' is missing the following properties from type 'HTMLInputElement': accept, align, alt, autocomplete, and 374 more.
+
+[7m201[0m       if (input === widthField || input === heightField) needsReentry.delete(input);
+[7m   [0m [91m                                                                             ~~~~~[0m
+
+[96msrc/components/v9/Pic.astro[0m:[93m5[0m:[93m63[0m - [91merror[0m[90m ts(6133): [0m'tag' is declared but its value is never read.
+
+[7m5[0m const { img, sizes, eager = false, class: cls, fit = 'cover', tag = true, position = '50% 50%', decorative = false } = Astro.props;
+[7m [0m [91m                                                              ~~~[0m
+
+[96msrc/pages/acustica.astro[0m:[93m152[0m:[93m29[0m - [91merror[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m152[0m         {leaks.map(([t, d], i) => <li><h3 class="h3">{t}</h3><p class="muted">{d}</p></li>)}
+[7m   [0m [91m                            ~[0m
+
+[96msrc/pages/projetos.astro[0m:[93m8[0m:[93m7[0m - [91merror[0m[90m ts(6133): [0m'total' is declared but its value is never read.
+
+[7m8[0m const total = log.photos.length;
+[7m [0m [91m      ~~~~~[0m
+
+[96msrc/pages/servicos.astro[0m:[93m26[0m:[93m82[0m - [91merror[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m26[0m       <nav class="svc-index" aria-label="Índice de soluções">{servicesV7.map((s, i) => <a href={`#${s.id}`}>{s.short}</a>)}</nav>
+[7m  [0m [91m                                                                                 ~[0m
+
+Result (62 files): 
+- 7 errors
+- 0 warnings
+- 0 hints
+
